@@ -1,7 +1,7 @@
 # Библиографический список
 
-Версия: 0.3  
-Состав: 62 записи R01–R62.  
+Версия: 0.4  
+Состав: 65 записей R01–R65.  
 Связанный аннотированный обзор: [ANNOTATED_BIBLIOGRAPHY.md](ANNOTATED_BIBLIOGRAPHY.md).  
 Реестр проверки: [SOURCE_AUDIT.md](SOURCE_AUDIT.md).
 
@@ -134,3 +134,9 @@
 61. Сысоев, П. В. Компетенция современного педагога в области искусственного интеллекта: структура и содержание. // Высшее образование в России. — 2025. — Т. 34. — № 6. — С. 58–79. DOI: https://doi.org/10.31992/0869-3617-2025-34-6-58-79.
 
 62. Кузьменко, М. В. Искусственный интеллект в школьном математическом образовании: осведомленность, готовность и использование учителями математики. // Психологическая наука и образование. — 2025. — Т. 30. — № 3. — С. 125–139. DOI: https://doi.org/10.17759/pse.2025300310.
+
+63. Agonács, N.; Matos, J. F. Heutagogy and self-determined learning: a review of the published literature on the application and implementation of the theory. // Open Learning: The Journal of Open, Distance and e-Learning. — 2019. — Т. 34. — № 3. — С. 223–240. DOI: https://doi.org/10.1080/02680513.2018.1562329.
+
+64. Moore, R. L. Developing lifelong learning with heutagogy: contexts, critiques, and challenges. // Distance Education. — 2020. — Т. 41. — № 3. — С. 381–401. DOI: https://doi.org/10.1080/01587919.2020.1766949.
+
+65. Sansone, C.; Renninger, K. A.; Harackiewicz, J. M. Motivating Self-Regulation: Utility Value, Interest Development, and the Potential for Intervention. // Educational Psychology Review. — 2026. — Т. 38. — С. 56. DOI: https://doi.org/10.1007/s10648-026-10142-7.
