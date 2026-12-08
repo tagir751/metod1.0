@@ -8,10 +8,11 @@
 2. docs/00_PROJECT_CONTEXT.md
 3. docs/01_MODEL_PRINCIPLES.md
 4. research/ANNOTATED_BIBLIOGRAPHY.md
-5. research/EVIDENCE_MAP.md
-6. docs/03_PILOT_DESIGN.md
-7. docs/04_TWO_LEVEL_LEARNING_CYCLE.md
-8. DECISIONS.md
+5. research/CORE_READING_GUIDE.md
+6. research/EVIDENCE_MAP.md
+7. docs/03_PILOT_DESIGN.md
+8. docs/04_TWO_LEVEL_LEARNING_CYCLE.md
+9. DECISIONS.md
 
 ## Текущая задача
 
@@ -104,4 +105,5 @@
 В репозитории появился файл PROFESSIONAL-RESUME-EDUCATION-2026-12-07.md. Он описывает реальный опыт проектной мастерской RoboCraft, робототехнических и цифровых проектов подростков, создание цифровых систем для образовательных организаций, а также рамки работы с задачами и ИИ. Использовать его как контекст происхождения проекта, но не как научное доказательство.
 
 Это уточнило архитектуру metod1.0: два вложенных цикла — короткий цикл освоения темы и длинный проектный цикл от замысла/проблемы до создания и проверки результата. Подробно — docs/04_TWO_LEVEL_LEARNING_CYCLE.md. Исследовательские основания добавлены в ANNOTATED_BIBLIOGRAPHY.md (R36–R57), EVIDENCE_MAP.md и references.bib. Текущая версия библиографии — 0.4, всего 57 позиций. Её ещё нужно проверить по полным текстам и нормализовать в единый библиографический стандарт.
+
 
