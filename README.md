@@ -19,7 +19,7 @@
 - [Рабочий дизайн пилота](docs/03_PILOT_DESIGN.md)
 - [Два уровня образовательного цикла](docs/04_TWO_LEVEL_LEARNING_CYCLE.md)
 - [Исследовательская база и аннотированная библиография](research/ANNOTATED_BIBLIOGRAPHY.md)
-- [Краткий маршрут по ключевым исследованиям](research/CORE_READING_GUIDE.md)
+- [Краткий маршрут по ключевым исследованиям (24 работы)](research/CORE_READING_GUIDE.md)
 - [Карта «источник → элемент модели → практическое следствие»](research/EVIDENCE_MAP.md)
 - [Формальный библиографический список](research/REFERENCE_LIST.md)
 - [Библиография в формате BibTeX](research/references.bib)
