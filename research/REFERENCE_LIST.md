@@ -1,6 +1,6 @@
 # Библиографический список
 
-Версия: 0.2  
+Версия: 0.3  
 Состав: 62 записи R01–R62.  
 Связанный аннотированный обзор: [ANNOTATED_BIBLIOGRAPHY.md](ANNOTATED_BIBLIOGRAPHY.md).  
 Реестр проверки: [SOURCE_AUDIT.md](SOURCE_AUDIT.md).
@@ -23,7 +23,7 @@
 
 06. Выготский, Л. С. Мышление и речь: психологические исследования. — Москва; Ленинград: Соцэкгиз, 1934. — 324 с. URL: https://search.rsl.ru/ru/record/01008656366.
 
-07. Vygotsky, L. S. Mind in Society: The Development of Higher Psychological Processes. / под ред. Cole, M.; John-Steiner, V.; Scribner, S.; Souberman, E.. — Cambridge, MA: Harvard University Press, 1978. — 174 с. URL: https://www.jstor.org/doi/xml/10.2307/j.ctvjf9vz4.
+07. Vygotsky, L. S. Mind in Society: The Development of Higher Psychological Processes. / под ред. Cole, M.; John-Steiner, V.; Scribner, S.; Souberman, E. — Cambridge, MA: Harvard University Press, 1978. — 174 с. URL: https://www.jstor.org/doi/xml/10.2307/j.ctvjf9vz4.
 
 08. Леонтьев, А. Н. Деятельность. Сознание. Личность. — Москва: Политиздат, 1975. — 304 с.
 
@@ -43,7 +43,7 @@
 
 16. Barnett, S. M.; Ceci, S. J. When and Where Do We Apply What We Learn? A Taxonomy for Far Transfer. // Psychological Bulletin. — 2002. — Т. 128. — № 4. — С. 612–637. DOI: https://doi.org/10.1037/0033-2909.128.4.612.
 
-17. National Academies of Sciences, E.; Medicine; How People Learn II: Learners, Contexts, and Cultures. — Washington, DC: The National Academies Press, 2018. DOI: https://doi.org/10.17226/24783.
+17. National Academies of Sciences, E.; Medicine. How People Learn II: Learners, Contexts, and Cultures. — Washington, DC: The National Academies Press, 2018. DOI: https://doi.org/10.17226/24783.
 
 18. Roediger, H. L.; Karpicke, J. D. Test-Enhanced Learning: Taking Memory Tests Improves Long-Term Retention. // Psychological Science. — 2006. — Т. 17. — № 3. — С. 249–255. DOI: https://doi.org/10.1111/j.1467-9280.2006.01693.x.
 
@@ -55,33 +55,33 @@
 
 22. Gizatullina, E. A.; Mavrina, I. A. Профессиональная субъектность студентов: к структуре и содержанию понятия. // Наука о человеке: гуманитарные исследования. — 2024. — Т. 18. — № 3. — С. 120–127. DOI: https://doi.org/10.57015/issn1998-5320.2024.18.3.11.
 
-23. Samchuk, V. K. Современные тенденции организации самостоятельной работы студентов среднего профессионального образования.  — 2024. URL: https://ratio-natura.ru/sites/default/files/2024-04/sovremennye-tendencii-organizacii-samostoyatelnoy-raboty-studentov-spo.pdf. (2024, № 1(9). Full-text PDF).
+23. Samchuk, V. K. Современные тенденции организации самостоятельной работы студентов среднего профессионального образования.  — 2024. URL: https://ratio-natura.ru/sites/default/files/2024-04/sovremennye-tendencii-organizacii-samostoyatelnoy-raboty-studentov-spo.pdf.
 
 24. Priestley, M.; Biesta, G.; Robinson, S. Teacher Agency: An Ecological Approach. — London; New York: Bloomsbury, 2015. DOI: https://doi.org/10.5040/9781474219426.
 
-25. UNESCO; Guidance for Generative AI in Education and Research. — Paris: UNESCO, 2023. ISBN 978-92-3-100612-8. URL: https://unesdoc.unesco.org/ark:/48223/pf0000386693.
+25. UNESCO. Guidance for Generative AI in Education and Research. — Paris: UNESCO, 2023. ISBN 978-92-3-100612-8. URL: https://unesdoc.unesco.org/ark:/48223/pf0000386693.
 
-26. UNESCO; AI Competency Framework for Teachers. — Paris: UNESCO, 2024. ISBN 978-92-3-100707-1. DOI: https://doi.org/10.54675/ZJTE2084.
+26. UNESCO. AI Competency Framework for Teachers. — Paris: UNESCO, 2024. ISBN 978-92-3-100707-1. DOI: https://doi.org/10.54675/ZJTE2084.
 
-27. Chen, S.; Cheung, A. C. K. Effect of Generative Artificial Intelligence on University Students Learning Outcomes: A Systematic Review and Meta-Analysis. // Educational Research Review. — 2025. — Т. 49. — С. 100737. DOI: https://doi.org/10.1016/j.edurev.2025.100737.
+27. Chen, S.; Cheung, A. C. K. Effect of Generative Artificial Intelligence on University Students Learning Outcomes: A Systematic Review and Meta-Analysis. // Educational Research Review. — 2025. — Т. 49. — Article 100737. DOI: https://doi.org/10.1016/j.edurev.2025.100737.
 
-28. Liu, X.; Yang, Y. Effects of generative AI on self-regulated learning and the incremental contributions of instructional interventions: evidence from a meta-analysis. // Frontiers in Psychology. — 2026. — Т. 17. — С. 1968882. DOI: https://doi.org/10.3389/fpsyg.2026.1968882.
+28. Liu, X.; Yang, Y. Effects of generative AI on self-regulated learning and the incremental contributions of instructional interventions: evidence from a meta-analysis. // Frontiers in Psychology. — 2026. — Т. 17. — Article 1968882. DOI: https://doi.org/10.3389/fpsyg.2026.1968882.
 
-29. Wang, G.; Wang, W.; Yang, D.; Ren, J. Generative AI, Cognitive Offloading, and Learner Agency in Higher Education: A Scoping Review. // Behavioral Sciences. — 2026. — Т. 16. — № 7. — С. 1150. DOI: https://doi.org/10.3390/bs16071150.
+29. Wang, G.; Wang, W.; Yang, D.; Ren, J. Generative AI, Cognitive Offloading, and Learner Agency in Higher Education: A Scoping Review. // Behavioral Sciences. — 2026. — Т. 16. — № 7. — Article 1150. DOI: https://doi.org/10.3390/bs16071150.
 
-30. Wu, X.; Zhu, P.; Zhang, J.; Yin, M.; others; ChatGPT's impact on student learning outcomes: a meta-analysis of 35 experimental studies. // Humanities and Social Sciences Communications. — 2026. — Т. 13. — С. 684. DOI: https://doi.org/10.1057/s41599-026-07019-z.
+30. Wu, X.; Zhu, P.; Zhang, J.; Yin, M.; others. ChatGPT's impact on student learning outcomes: a meta-analysis of 35 experimental studies. // Humanities and Social Sciences Communications. — 2026. — Т. 13. — С. 684. DOI: https://doi.org/10.1057/s41599-026-07019-z.
 
-31. Kumar, A.; Wongsirichot, T.; Nanthaamornphong, A. Generative AI in computing education: A systematic review and a framework for responsible integration. // Computers and Education: Artificial Intelligence. — 2026. — Т. 11. — С. 100677. DOI: https://doi.org/10.1016/j.caeai.2026.100677.
+31. Kumar, A.; Wongsirichot, T.; Nanthaamornphong, A. Generative AI in computing education: A systematic review and a framework for responsible integration. // Computers and Education: Artificial Intelligence. — 2026. — Т. 11. — Article 100677. DOI: https://doi.org/10.1016/j.caeai.2026.100677.
 
 32. Melanou, C.; Beege, M.; Kimmig, M. Generative AI and Learning Dynamics in Higher Education: A Longitudinal Empirical Study. // Journal of Computer Assisted Learning. — 2026. DOI: https://doi.org/10.1002/jcal.70322.
 
 33. Crompton, H.; Burke, D. Higher education assessments in the age of GenAI: a systematic review. // International Journal of Educational Technology in Higher Education. — 2026. — Т. 23. — С. 56. DOI: https://doi.org/10.1186/s41239-026-00627-4.
 
-34. Черкашнев, Р. Ю. Цифровая готовность и информированная тревожность студентов среднего профессионального образования: социологическое исследование паттернов освоения технологий искусственного интеллекта. // Журнал Сибирского федерального университета. Гуманитарные науки. — 2026. — Т. 19. — № 10. — С. 2199–2213. URL: https://journal.sfu-kras.ru/article/160182. (EDN: SKSGZD).
+34. Черкашнев, Р. Ю. Цифровая готовность и информированная тревожность студентов среднего профессионального образования: социологическое исследование паттернов освоения технологий искусственного интеллекта. // Журнал Сибирского федерального университета. Гуманитарные науки. — 2026. — Т. 19. — № 10. — С. 2199–2213. URL: https://journal.sfu-kras.ru/article/160182. EDN: SKSGZD.
 
-35. Зеркалий, Н. Г.; Вербицкая, Н. В. Интеграция ИИ в СПО: дидактические возможности, методические риски и перспективы практико-ориентированной среды. // Вестник Кемеровского государственного университета. Серия: Гуманитарные и общественные науки. — 2026. — Т. 10. — № 4. — С. 683–698. DOI: https://doi.org/10.21603/2542-1840-2026-10-4-683-698. (EDN: ILZROS).
+35. Зеркалий, Н. Г.; Вербицкая, Н. В. Интеграция ИИ в СПО: дидактические возможности, методические риски и перспективы практико-ориентированной среды. // Вестник Кемеровского государственного университета. Серия: Гуманитарные и общественные науки. — 2026. — Т. 10. — № 4. — С. 683–698. DOI: https://doi.org/10.21603/2542-1840-2026-10-4-683-698. EDN: ILZROS.
 
-36. Papert, S.; Harel, I. Situating Constructionism. // Constructionism / под ред. Harel, I.; Papert, S.. — Norwood, NJ: Ablex Publishing Corporation, 1991. URL: https://www.papert.org/articles/SituatingConstructionism.html.
+36. Papert, S.; Harel, I. Situating Constructionism. // Constructionism / под ред. Harel, I.; Papert, S. — Norwood, NJ: Ablex Publishing Corporation, 1991. URL: https://www.papert.org/articles/SituatingConstructionism.html.
 
 37. Dewey, J. Experience and Education. — New York: Macmillan, 1938.
 
@@ -93,21 +93,21 @@
 
 41. Chen, C.-H.; Yang, Y.-C. Revisiting the Effects of Project-Based Learning on Students' Academic Achievement: A Meta-Analysis Investigating Moderators. // Educational Research Review. — 2019. — Т. 26. — С. 71–81. DOI: https://doi.org/10.1016/j.edurev.2018.11.001.
 
-42. Zhang, L.; Ma, Y. A Study of the Impact of Project-Based Learning on Student Learning Effects: A Meta-Analysis Study. // Frontiers in Psychology. — 2023. — Т. 14. — С. 1202728. DOI: https://doi.org/10.3389/fpsyg.2023.1202728.
+42. Zhang, L.; Ma, Y. A Study of the Impact of Project-Based Learning on Student Learning Effects: A Meta-Analysis Study. // Frontiers in Psychology. — 2023. — Т. 14. — Article 1202728. DOI: https://doi.org/10.3389/fpsyg.2023.1202728.
 
-43. Farshad, S.; Fortin, C. An Umbrella Review of Meta-Analyses on Project-Based Learning: Effects on Academic Achievement, Higher-Order Thinking, and 21st-Century Skills. // Educational Research Review. — 2026. — Т. 52. — С. 100809. DOI: https://doi.org/10.1016/j.edurev.2026.100809.
+43. Farshad, S.; Fortin, C. An Umbrella Review of Meta-Analyses on Project-Based Learning: Effects on Academic Achievement, Higher-Order Thinking, and 21st-Century Skills. // Educational Research Review. — 2026. — Т. 52. — Article 100809. DOI: https://doi.org/10.1016/j.edurev.2026.100809.
 
 44. Hmelo-Silver, C. E. Problem-Based Learning: What and How Do Students Learn?. // Educational Psychology Review. — 2004. — Т. 16. — С. 235–266. DOI: https://doi.org/10.1023/B:EDPR.0000034022.16470.f3.
 
 45. Engle, R. A.; Conant, F. R. Guiding Principles for Fostering Productive Disciplinary Engagement: Explaining an Emergent Argument in a Community of Learners Classroom. // Cognition and Instruction. — 2002. — Т. 20. — № 4. — С. 399–483. DOI: https://doi.org/10.1207/S1532690XCI2004_1.
 
-46. Fatin, N. N.; Arifin, Z.; Gunadi, G.; Ilma, A. Z. Project-Based Learning in Technical and Vocational Education and Training (TVET): A Systematic Review of Its Impact on Students' Creativity and Communication Skills. // The Journal of Continuing Higher Education. — 2026. DOI: https://doi.org/10.1080/07377363.2026.2721840. (Published online 8 September 2026).
+46. Fatin, N. N.; Arifin, Z.; Gunadi, G.; Ilma, A. Z. Project-Based Learning in Technical and Vocational Education and Training (TVET): A Systematic Review of Its Impact on Students' Creativity and Communication Skills. // The Journal of Continuing Higher Education. — 2026. DOI: https://doi.org/10.1080/07377363.2026.2721840.
 
 47. Казакова, И. С.; Миньяр-Белоручева, Е. Ю.; Емельяненко, М. С.; Герасименко, С. В. Методические рекомендации по организации проектного обучения в образовательных организациях среднего профессионального образования. — Москва: ФГБОУ ДПО ИРПО, 2022. — 90 с. URL: https://vspc34.ru/filesfordownload/Proektnoe_obuchenie/Методические%20рекомендации.pdf.
 
-48. Miroshin, D. G.; Michurova, N. N.; Shterenzon, V. A. Organization of Project-Based Training of Students in Terms of Social Partnership Between a College, University and Enterprise. // Pedagogy and Education. — 2023. — № 4. — С. 228–240. DOI: https://doi.org/10.7256/2454-0676.2023.4.31929. (EDN: KOFROP).
+48. Miroshin, D. G.; Michurova, N. N.; Shterenzon, V. A. Organization of Project-Based Training of Students in Terms of Social Partnership Between a College, University and Enterprise. // Pedagogy and Education. — 2023. — № 4. — С. 228–240. DOI: https://doi.org/10.7256/2454-0676.2023.4.31929. EDN: KOFROP.
 
-49. Сясь, Ю. Ю. Проектное обучение как метод формирования иноязычной профессиональной компетенции студентов педагогического колледжа. // Вестник Кемеровского государственного университета. Серия: Гуманитарные и общественные науки. — 2026. — Т. 10. — № 1. — С. 124–136. DOI: https://doi.org/10.21603/2542-1840-2026-10-1-124-136. (EDN: OZIFMI).
+49. Сясь, Ю. Ю. Проектное обучение как метод формирования иноязычной профессиональной компетенции студентов педагогического колледжа. // Вестник Кемеровского государственного университета. Серия: Гуманитарные и общественные науки. — 2026. — Т. 10. — № 1. — С. 124–136. DOI: https://doi.org/10.21603/2542-1840-2026-10-1-124-136. EDN: OZIFMI.
 
 50. Горбович, М. В. Специфика проектной деятельности в образовательных организациях СПО. // Мир педагогики и психологии. — 2026. — № 4(117). URL: https://scipress.ru/pedagogy/articles/spetsifika-proektnoj-deyatelnosti-v-obrazovatelnykh-organizatsiyakh-spo.html.
 
@@ -115,17 +115,17 @@
 
 52. Davies, S.; Seitamaa-Hakkarainen, P. Research on K-12 Maker Education in the Early 2020s: A Systematic Literature Review. // International Journal of Technology and Design Education. — 2025. — Т. 35. — № 2. — С. 763–788. DOI: https://doi.org/10.1007/s10798-024-09921-6.
 
-53. Pearson, H. A.; Dubé, A. K. Developing Maker Activities to Enhance Adolescents' Self-Directed Learning: A Systematic Review. // International Journal of Child-Computer Interaction. — 2025. — Т. 44. — С. 100739. DOI: https://doi.org/10.1016/j.ijcci.2025.100739.
+53. Pearson, H. A.; Dubé, A. K. Developing Maker Activities to Enhance Adolescents' Self-Directed Learning: A Systematic Review. // International Journal of Child-Computer Interaction. — 2025. — Т. 44. — Article 100739. DOI: https://doi.org/10.1016/j.ijcci.2025.100739.
 
 54. Elmoazen, R.; López-Pernas, S.; Saqr, M. Mapping Makerspaces in Education: A Meta-Systematic Review. // International Journal of Technology and Design Education. — 2026. — Т. 36. — С. 2771–2795. DOI: https://doi.org/10.1007/s10798-026-10093-8.
 
-55. Quintana-Ordorika, A.; Garay-Ruiz, U.; Portillo-Berasaluce, J. A Systematic Review of the Literature on Maker Education and Teacher Training. // Education Sciences. — 2024. — Т. 14. — № 12. — С. 1310. DOI: https://doi.org/10.3390/educsci14121310.
+55. Quintana-Ordorika, A.; Garay-Ruiz, U.; Portillo-Berasaluce, J. A Systematic Review of the Literature on Maker Education and Teacher Training. // Education Sciences. — 2024. — Т. 14. — № 12. — Article 1310. DOI: https://doi.org/10.3390/educsci14121310.
 
-56. Vlachopoulos, D.; Makri, A. A Systematic Literature Review on Authentic Assessment in Higher Education: Best Practices for the Development of 21st Century Skills, and Policy Considerations. // Studies in Educational Evaluation. — 2024. — Т. 83. — С. 101425. DOI: https://doi.org/10.1016/j.stueduc.2024.101425.
+56. Vlachopoulos, D.; Makri, A. A Systematic Literature Review on Authentic Assessment in Higher Education: Best Practices for the Development of 21st Century Skills, and Policy Considerations. // Studies in Educational Evaluation. — 2024. — Т. 83. — Article 101425. DOI: https://doi.org/10.1016/j.stueduc.2024.101425.
 
 57. Nallaya, S.; Gentili, S.; Weeks, S.; Baldock, K. The Validity, Reliability, Academic Integrity and Integration of Oral Assessments in Higher Education: A Systematic Review. // Issues in Educational Research. — 2024. — Т. 34. — № 2. — С. 629–646. URL: https://www.iier.org.au/iier34/nallaya-abs.html.
 
-58. Волобуева, Т. Б. Повышение квалификации учителей по использованию искусственного интеллекта: содержательные акценты. // Научное обеспечение системы повышения квалификации кадров. — 2025. — № 1 (62). URL: https://sci.ru/articles/50077. (Full pagination and DOI not available in the accessible bibliographic record).
+58. Волобуева, Т. Б. Повышение квалификации учителей по использованию искусственного интеллекта: содержательные акценты. // Научное обеспечение системы повышения квалификации кадров. — 2025. — № 1 (62). URL: https://sci.ru/articles/50077. (Страницы и DOI не указаны в доступной записи).
 
 59. Глухов, А. П.; Камнева, О. С.; Соломина, И. Г. Цифровая грамотность педагогов: концептуализация и мониторинг. // Научно-педагогическое обозрение. — 2022. — № 5 (45). — С. 39–47. DOI: https://doi.org/10.23951/2307-6127-2022-5-39-47.
 
