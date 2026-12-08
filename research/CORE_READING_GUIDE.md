@@ -167,7 +167,7 @@
 
 Если времени мало, начать с R01, R11, R13, R36, R40, R43, R44, R46, R16, R20, R25, R28, R31 и R47 из полного списка.
 
-Полный список из 62 источников и подробные аннотации находятся в [ANNOTATED_BIBLIOGRAPHY.md](ANNOTATED_BIBLIOGRAPHY.md). Методологические ограничения и происхождение записей — в [SOURCE_AUDIT.md](SOURCE_AUDIT.md).
+Полный список из 65 источников и подробные аннотации находятся в [ANNOTATED_BIBLIOGRAPHY.md](ANNOTATED_BIBLIOGRAPHY.md). Методологические ограничения и происхождение записей — в [SOURCE_AUDIT.md](SOURCE_AUDIT.md).
 
 ## Позиция автора проекта
 
