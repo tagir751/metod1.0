@@ -21,6 +21,7 @@
 - [Исследовательская база и аннотированная библиография](research/ANNOTATED_BIBLIOGRAPHY.md)
 - [Краткий маршрут по ключевым исследованиям](research/CORE_READING_GUIDE.md)
 - [Карта «источник → элемент модели → практическое следствие»](research/EVIDENCE_MAP.md)
+- [Формальный библиографический список](research/REFERENCE_LIST.md)
 - [Библиография в формате BibTeX](research/references.bib)
 - [Профессиональное резюме и контекст практики](PROFESSIONAL-RESUME-EDUCATION-2026-12-07.md)
 - [Проверка и статус источников](research/SOURCE_AUDIT.md)
