@@ -31,6 +31,7 @@
 - [Рабочий дизайн пилота](docs/03_PILOT_DESIGN.md)
 - [Два уровня образовательного цикла](docs/04_TWO_LEVEL_LEARNING_CYCLE.md)
 - [Общее описание методики и смысловой граф](docs/05_METHOD_OVERVIEW.md)
+- [Критический аудит смыслового графа](docs/06_GRAPH_AUDIT.md)
 - [Исследовательская база и аннотированная библиография](research/ANNOTATED_BIBLIOGRAPHY.md)
 - [Краткий маршрут по ключевым исследованиям (24 работы)](research/CORE_READING_GUIDE.md)
 - [Карта «источник → элемент модели → практическое следствие»](research/EVIDENCE_MAP.md)
