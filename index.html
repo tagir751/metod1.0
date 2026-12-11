@@ -40,7 +40,7 @@ a{color:inherit}.shell{max-width:1440px;margin:auto;padding:28px 34px 70px}.top{
 <div class="stats">
   <div class="stat"><b>3</b><span>связанных контура обучения</span></div>
   <div class="stat"><b>5</b><span>стран в сравнительном исследовании</span></div>
-  <div class="stat"><b>10</b><span>опубликованных документов</span></div>
+  <div class="stat"><b>11</b><span>опубликованных документов</span></div>
 </div>
 <div class="layout" id="library">
 <aside class="sidebar">
@@ -49,6 +49,7 @@ a{color:inherit}.shell{max-width:1440px;margin:auto;padding:28px 34px 70px}.top{
   <nav class="nav" id="nav">
     <button class="active" data-filter="all">Все документы</button>
     <button data-filter="method">Методология</button>
+    <button data-filter="teacher">Педагогу</button>
     <button data-filter="research">Исследования</button>
     <button data-filter="director">Директор и пилот</button>
     <button data-filter="komexpo">Позиционирование</button>
@@ -73,6 +74,7 @@ a{color:inherit}.shell{max-width:1440px;margin:auto;padding:28px 34px 70px}.top{
 <script src="https://cdn.jsdelivr.net/npm/dompurify@3.2.6/dist/purify.min.js"></script>
 <script>
 const docs=[
+{id:"teacher",group:"teacher",tag:"Для педагога",title:"Давайте учиться вместе",desc:"Живой разговор о первом уроке, самостоятельности ученика, проектах, групповой работе и ИИ.",file:"teacher-conversation.md",source:"docs/08_TEACHER_CONVERSATION.md"},
 {id:"method",group:"method",tag:"Методология",title:"Интегрированная модель обучения",desc:"Три контура: тематический цикл, проектный цикл и педагогическое проектирование.",file:"metod1-method-overview.md",source:"docs/05_METHOD_OVERVIEW.md"},
 {id:"audit",group:"method",tag:"Архитектура",title:"Аудит методологической схемы",desc:"Проверка целостности модели, связей, противоречий и зон, требующих уточнения.",file:"metod2-architecture-audit.md",source:"docs/06_GRAPH_AUDIT.md"},
 {id:"research",group:"research",tag:"Исследование · 5 стран",title:"Оценивание практических результатов в условиях доступности ИИ",desc:"20 практик и стандартов, модели оценки, ограничения доказательств, схема пилота и журнал верификации.",file:"integrated-research-note.md",source:"research/komexpo/INTEGRATED_RESEARCH_NOTE_2026-12-10.md"},
